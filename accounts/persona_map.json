@@ -1,0 +1,69 @@
+{
+  "personas": {
+    "chief_information_officer": {
+      "title_variants": ["CIO", "Chief Information Officer", "Chief Technology Officer", "CTO"],
+      "priorities": [
+        "Reduce technical debt and simplify architecture",
+        "Accelerate time-to-value on AI investments",
+        "Improve system reliability and scalability",
+        "Control costs while driving innovation"
+      ],
+      "agentforce_message": "Agentforce deploys production-ready AI agents on the platform your teams already use — no separate AI infrastructure, no model training, no hallucination risk. It's grounded in your CRM data with built-in trust guardrails.",
+      "data_cloud_message": "Data Cloud eliminates the need for expensive, brittle point-to-point integrations. Zero-copy architecture connects your existing data lakes and warehouses without moving data — reducing infrastructure costs and time-to-insight.",
+      "pain_points": ["AI project failure rates", "Integration complexity", "Security and compliance", "Vendor sprawl"],
+      "metrics_they_care_about": ["Total cost of ownership", "Time to deploy", "System uptime", "Integration maintenance costs"]
+    },
+    "chief_data_officer": {
+      "title_variants": ["CDO", "Chief Data Officer", "Chief Data & Analytics Officer", "VP Data & Analytics"],
+      "priorities": [
+        "Create a single source of truth for customer data",
+        "Enable self-service analytics and data access",
+        "Ensure data governance and compliance",
+        "Monetize data assets"
+      ],
+      "agentforce_message": "Agentforce is only as good as the data it's grounded in — and Data Cloud ensures your agents have access to harmonized, governed, real-time customer data. Together, they turn your data investment into autonomous customer experiences.",
+      "data_cloud_message": "Data Cloud is purpose-built for customer data unification. It ingests, harmonizes, and activates data from any source with identity resolution, calculated insights, and real-time segments — all governed and audit-ready.",
+      "pain_points": ["Data silos", "Poor data quality", "Slow time-to-insight", "Compliance risk"],
+      "metrics_they_care_about": ["Data coverage and completeness", "Identity resolution match rates", "Time from data to activation", "Governance compliance scores"]
+    },
+    "vp_customer_experience": {
+      "title_variants": ["VP CX", "SVP Customer Experience", "Chief Customer Officer", "Head of Customer Experience"],
+      "priorities": [
+        "Improve NPS / CSAT scores",
+        "Reduce customer effort and friction",
+        "Enable personalization at scale",
+        "Reduce cost-to-serve while improving quality"
+      ],
+      "agentforce_message": "Agentforce resolves customer issues in seconds — not minutes. Autonomous agents handle routine inquiries 24/7 with the same quality your best reps deliver, while freeing human agents for complex, high-empathy interactions.",
+      "data_cloud_message": "Your customers don't experience channels — they experience your brand. Data Cloud gives every touchpoint (agent, email, app, store) the same unified, real-time customer context so every interaction feels personal.",
+      "pain_points": ["Long wait times", "Repetitive agent tasks", "Inconsistent cross-channel experience", "Rising support costs"],
+      "metrics_they_care_about": ["CSAT / NPS", "Average handle time", "First contact resolution", "Cost per interaction", "Customer effort score"]
+    },
+    "vp_digital": {
+      "title_variants": ["SVP Digital", "VP Digital Transformation", "Chief Digital Officer", "Head of Digital"],
+      "priorities": [
+        "Accelerate digital channel adoption",
+        "Build seamless omnichannel experiences",
+        "Drive self-service and automation",
+        "Demonstrate digital ROI"
+      ],
+      "agentforce_message": "Agentforce is the next evolution of digital self-service. Instead of static FAQ pages and rigid chatbots, customers interact with AI agents that understand context, take action, and resolve issues — driving digital containment above 60%.",
+      "data_cloud_message": "Data Cloud powers your digital experiences with real-time customer intelligence. Whether it's personalizing a web experience, triggering a proactive notification, or informing an agent interaction — the unified profile is the engine.",
+      "pain_points": ["Low digital adoption rates", "Chatbot deflection without resolution", "Fragmented digital experiences", "Proving digital ROI"],
+      "metrics_they_care_about": ["Digital containment rate", "Self-service adoption", "Digital channel NPS", "Cost savings from automation"]
+    },
+    "cfo_coo": {
+      "title_variants": ["CFO", "COO", "Chief Financial Officer", "Chief Operating Officer"],
+      "priorities": [
+        "Reduce operating costs",
+        "Improve margins and efficiency",
+        "Scale operations without linear headcount growth",
+        "Risk management and compliance"
+      ],
+      "agentforce_message": "Every Agentforce conversation that doesn't require a human agent saves $5-15 per interaction. At enterprise scale, that's tens of millions in annual savings — while actually improving customer satisfaction.",
+      "data_cloud_message": "Data Cloud reduces the hidden costs of bad data — misdirected marketing spend, duplicate customer records, compliance violations, and missed cross-sell opportunities. Unified data drives both top-line growth and bottom-line savings.",
+      "pain_points": ["Rising labor costs", "Inefficient processes", "Revenue leakage", "Compliance penalties"],
+      "metrics_they_care_about": ["Cost per interaction", "Operating margin", "Revenue per customer", "Compliance cost avoidance"]
+    }
+  }
+}

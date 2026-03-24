@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "description": "Prioritized target accounts for Agentforce & Data Cloud prospecting",
+    "last_updated": "2026-03-24",
+    "prioritization_criteria": [
+      "High customer service volume (Agentforce fit)",
+      "Multi-channel / fragmented data (Data Cloud fit)",
+      "Existing Salesforce footprint (expansion play)",
+      "Digital transformation initiatives underway",
+      "Industry alignment with Agentforce & Data Cloud use cases"
+    ]
+  },
+  "tier_1_accounts": [
+    {
+      "company": "United Healthcare Group",
+      "industry": "Healthcare / Insurance",
+      "employees": "400,000+",
+      "revenue": "$371B",
+      "why_agentforce": "Massive member service volume; AI agents can automate benefits inquiries, claims status, and prior authorization workflows — reducing call center costs by 30-40%.",
+      "why_data_cloud": "Fragmented member data across claims, pharmacy, provider networks, and wellness programs. Data Cloud unifies the member 360 for personalized outreach and risk stratification.",
+      "key_personas": ["CIO", "VP Customer Experience", "SVP Digital Health", "Chief Data Officer"],
+      "trigger_events": ["Announced $1B digital transformation initiative", "Expanding telehealth and AI-driven care coordination"],
+      "existing_salesforce": "Health Cloud, Service Cloud",
+      "priority_score": 98
+    },
+    {
+      "company": "JPMorgan Chase",
+      "industry": "Financial Services",
+      "employees": "300,000+",
+      "revenue": "$162B",
+      "why_agentforce": "High-volume retail banking inquiries (account balances, fraud alerts, loan applications) that autonomous agents can resolve without human handoff.",
+      "why_data_cloud": "Customer data siloed across consumer banking, wealth management, commercial banking, and credit card divisions. Data Cloud creates a unified financial profile for cross-sell and compliance.",
+      "key_personas": ["Chief Digital Officer", "Head of AI & ML", "SVP Retail Banking Operations", "CTO"],
+      "trigger_events": ["Investing $15B annually in technology", "Building in-house AI capabilities — opportunity to complement with Agentforce"],
+      "existing_salesforce": "Financial Services Cloud, Marketing Cloud",
+      "priority_score": 96
+    },
+    {
+      "company": "The Home Depot",
+      "industry": "Retail",
+      "employees": "475,000+",
+      "revenue": "$157B",
+      "why_agentforce": "Pro customer and DIY support at scale — agents can handle order tracking, product recommendations, installation scheduling, and returns autonomously.",
+      "why_data_cloud": "Online, in-store, and Pro customer data lives in separate systems. Data Cloud unifies purchase history, project preferences, and loyalty data for true omnichannel personalization.",
+      "key_personas": ["CIO", "SVP E-Commerce", "VP Customer Experience", "Chief Data & Analytics Officer"],
+      "trigger_events": ["Accelerating interconnected retail strategy", "Investing heavily in Pro customer ecosystem"],
+      "existing_salesforce": "Commerce Cloud, Service Cloud",
+      "priority_score": 95
+    },
+    {
+      "company": "Delta Air Lines",
+      "industry": "Airlines / Travel",
+      "employees": "100,000+",
+      "revenue": "$58B",
+      "why_agentforce": "Enormous customer service demand during irregular operations (weather delays, cancellations). AI agents can autonomously rebook passengers, issue credits, and manage SkyMiles inquiries.",
+      "why_data_cloud": "Passenger data scattered across reservations, SkyMiles loyalty, cargo, and partner airlines. Unified profiles enable real-time personalization and proactive service recovery.",
+      "key_personas": ["Chief Customer Experience Officer", "CIO", "SVP Digital Commerce", "VP Loyalty & Partnerships"],
+      "trigger_events": ["Launched AI-powered customer tools", "Premium strategy requires deeper personalization"],
+      "existing_salesforce": "Service Cloud, Marketing Cloud",
+      "priority_score": 94
+    },
+    {
+      "company": "Anthem / Elevance Health",
+      "industry": "Healthcare / Insurance",
+      "employees": "100,000+",
+      "revenue": "$171B",
+      "why_agentforce": "Member services handle millions of inquiries annually on benefits, claims, and provider searches. Agentforce automates Tier 1 and Tier 2 interactions with grounded, compliant responses.",
+      "why_data_cloud": "Clinical, claims, pharmacy, and social determinants data are siloed. Data Cloud enables a holistic member view for care management and population health.",
+      "key_personas": ["Chief Digital Officer", "CIO", "VP Member Experience", "Chief Data Officer"],
+      "trigger_events": ["Rebranded to Elevance Health with digital-first strategy", "AI investments in care management"],
+      "existing_salesforce": "Health Cloud",
+      "priority_score": 93
+    },
+    {
+      "company": "Comcast / Xfinity",
+      "industry": "Telecommunications / Media",
+      "employees": "186,000+",
+      "revenue": "$121B",
+      "why_agentforce": "Top customer complaint category is support. Agentforce can handle billing disputes, service troubleshooting, plan changes, and appointment scheduling — reducing churn and support costs.",
+      "why_data_cloud": "Subscriber data across cable, internet, mobile, Peacock streaming, and business services. Unified view enables retention plays and intelligent upsell at the right moment.",
+      "key_personas": ["EVP Customer Experience", "CIO", "SVP Digital Platforms", "VP Data & Analytics"],
+      "trigger_events": ["Subscriber growth pressure from cord-cutting", "Investing in converged connectivity experience"],
+      "existing_salesforce": "Service Cloud, Communications Cloud",
+      "priority_score": 92
+    },
+    {
+      "company": "Walgreens Boots Alliance",
+      "industry": "Retail Pharmacy / Healthcare",
+      "employees": "325,000+",
+      "revenue": "$139B",
+      "why_agentforce": "Pharmacy inquiries (refill status, insurance coverage, drug interactions) and healthcare services create massive contact center volume — ideal for autonomous agent resolution.",
+      "why_data_cloud": "Patient/customer data across pharmacy, clinic, loyalty (myWalgreens), and health services. Data Cloud unifies for personalized health journeys and adherence programs.",
+      "key_personas": ["Chief Customer Officer", "CIO", "VP Digital Health", "SVP Pharmacy Operations"],
+      "trigger_events": ["Healthcare services expansion with VillageMD", "Digital pharmacy transformation"],
+      "existing_salesforce": "Health Cloud, Marketing Cloud",
+      "priority_score": 91
+    },
+    {
+      "company": "Toyota Motor North America",
+      "industry": "Automotive",
+      "employees": "370,000+",
+      "revenue": "$274B",
+      "why_agentforce": "Dealer and customer support for vehicle inquiries, recall management, financing questions, and connected vehicle services. Agents reduce dealer dependency for routine questions.",
+      "why_data_cloud": "Customer lifecycle data from purchase, financing, service appointments, connected car telemetry, and Toyota Financial Services. Unified profiles drive retention and service revenue.",
+      "key_personas": ["VP Connected Technologies", "Chief Digital Officer", "SVP Customer Experience", "CIO"],
+      "trigger_events": ["EV transition creating new customer engagement models", "Connected vehicle data explosion"],
+      "existing_salesforce": "Sales Cloud, Service Cloud",
+      "priority_score": 90
+    }
+  ],
+  "tier_2_accounts": [
+    {
+      "company": "Marriott International",
+      "industry": "Hospitality",
+      "employees": "177,000+",
+      "revenue": "$23B",
+      "why_agentforce": "Guest inquiries on reservations, loyalty points (Bonvoy), room preferences, and concierge services. AI agents deliver instant, personalized responses 24/7.",
+      "why_data_cloud": "Guest data fragmented across 30+ brands, Bonvoy loyalty, on-property PMS, and third-party OTAs. Unified guest profile enables true personalization at scale.",
+      "key_personas": ["Chief Customer Officer", "CIO", "SVP Digital & Loyalty", "VP Revenue Management"],
+      "trigger_events": ["Bonvoy program expansion", "AI-driven personalization initiative"],
+      "existing_salesforce": "Marketing Cloud, Service Cloud",
+      "priority_score": 88
+    },
+    {
+      "company": "FedEx",
+      "industry": "Logistics / Shipping",
+      "employees": "500,000+",
+      "revenue": "$87B",
+      "why_agentforce": "Package tracking, delivery exceptions, claims processing, and rate inquiries create enormous support volume. Autonomous agents resolve 60%+ without human intervention.",
+      "why_data_cloud": "Shipper data across Express, Ground, Freight, and e-commerce platforms. Unified customer view reveals cross-sell opportunities and churn risk.",
+      "key_personas": ["Chief Customer Officer", "CIO", "SVP Digital Access", "VP Data Science"],
+      "trigger_events": ["Network consolidation (Express + Ground)", "DRIVE transformation program"],
+      "existing_salesforce": "Sales Cloud, Service Cloud",
+      "priority_score": 87
+    },
+    {
+      "company": "Cigna Group",
+      "industry": "Healthcare / Insurance",
+      "employees": "70,000+",
+      "revenue": "$195B",
+      "why_agentforce": "Member and provider inquiries on claims, eligibility, and formulary coverage. Agentforce handles high-frequency, low-complexity interactions with compliance guardrails.",
+      "why_data_cloud": "Data siloed across Cigna Healthcare, Express Scripts pharmacy, and Evernorth health services. Unified view enables coordinated care and cost optimization.",
+      "key_personas": ["Chief Digital & Analytics Officer", "CIO", "VP Member Engagement", "SVP Technology"],
+      "trigger_events": ["Express Scripts integration deepening", "Evernorth platform buildout"],
+      "existing_salesforce": "Health Cloud",
+      "priority_score": 86
+    },
+    {
+      "company": "Target Corporation",
+      "industry": "Retail",
+      "employees": "440,000+",
+      "revenue": "$107B",
+      "why_agentforce": "Order support, returns, registry management, and Circle loyalty questions. AI agents handle peak-season surges without staffing headcount increases.",
+      "why_data_cloud": "Target Circle, in-store, online, same-day delivery (Shipt), and Target Plus marketplace data. Unified profiles unlock next-level personalization.",
+      "key_personas": ["Chief Digital Officer", "CIO", "SVP Guest Experience", "VP Data & Analytics"],
+      "trigger_events": ["Target Circle relaunch with paid tier", "AI and automation investments in supply chain"],
+      "existing_salesforce": "Commerce Cloud, Marketing Cloud",
+      "priority_score": 85
+    },
+    {
+      "company": "American Express",
+      "industry": "Financial Services",
+      "employees": "77,000+",
+      "revenue": "$60B",
+      "why_agentforce": "Card member servicing — dispute resolution, reward point inquiries, travel booking support. Agentforce augments their premium service reputation with 24/7 AI availability.",
+      "why_data_cloud": "Card member spending data, merchant network data, travel bookings, and co-brand partner data. Unified profiles enhance personalized offers and risk management.",
+      "key_personas": ["Chief Data Officer", "CIO", "President Global Services", "SVP Digital Labs"],
+      "trigger_events": ["Gen Z customer acquisition push", "AI strategy for personalized recommendations"],
+      "existing_salesforce": "Financial Services Cloud, Marketing Cloud",
+      "priority_score": 84
+    },
+    {
+      "company": "Hilton Worldwide",
+      "industry": "Hospitality",
+      "employees": "178,000+",
+      "revenue": "$10B",
+      "why_agentforce": "Guest services, Hilton Honors support, digital key issues, and room requests. AI agents extend the 'Hilton hospitality' brand promise around the clock.",
+      "why_data_cloud": "Guest profiles across 22 brands, Honors loyalty, connected room IoT, and meeting/events. Unified view drives personalization and direct booking growth.",
+      "key_personas": ["Chief Customer Officer", "CIO", "SVP Digital Products", "VP Loyalty & Partnerships"],
+      "trigger_events": ["Record expansion pipeline", "Connected Room technology rollout"],
+      "existing_salesforce": "Service Cloud, Marketing Cloud",
+      "priority_score": 83
+    },
+    {
+      "company": "CVS Health",
+      "industry": "Healthcare / Retail Pharmacy",
+      "employees": "300,000+",
+      "revenue": "$357B",
+      "why_agentforce": "Pharmacy, MinuteClinic, Aetna insurance, and Caremark PBM inquiries. Agentforce provides a single intelligent front door across all CVS Health services.",
+      "why_data_cloud": "Customer data fragmented across CVS Pharmacy, Aetna, Caremark, MinuteClinic, and ExtraCare loyalty. Unified health consumer profile is the holy grail.",
+      "key_personas": ["Chief Digital Officer", "CIO", "SVP Consumer Health", "VP Data & Analytics"],
+      "trigger_events": ["Health services integration strategy", "AI-powered health concierge vision"],
+      "existing_salesforce": "Health Cloud, Marketing Cloud",
+      "priority_score": 82
+    },
+    {
+      "company": "Verizon Communications",
+      "industry": "Telecommunications",
+      "employees": "117,000+",
+      "revenue": "$134B",
+      "why_agentforce": "Customer support for wireless, Fios, and business services. Agent handles plan changes, billing, device troubleshooting, and network issue resolution.",
+      "why_data_cloud": "Subscriber data across consumer wireless, Fios, business solutions, and TracFone. Unified profiles enable intelligent retention offers and service bundling.",
+      "key_personas": ["Chief Customer Officer", "CIO", "SVP Digital Experience", "Chief Data Officer"],
+      "trigger_events": ["myPlan customization expansion", "AI-first customer experience roadmap"],
+      "existing_salesforce": "Communications Cloud, Service Cloud",
+      "priority_score": 81
+    }
+  ],
+  "tier_3_emerging_accounts": [
+    {
+      "company": "Lowe's Companies",
+      "industry": "Retail / Home Improvement",
+      "why_fit": "Pro customer segment + DIY support = high Agentforce volume. Omnichannel data unification for Data Cloud.",
+      "priority_score": 78
+    },
+    {
+      "company": "Humana",
+      "industry": "Healthcare / Insurance",
+      "why_fit": "Medicare-focused member services ideal for Agentforce. Health data unification for population health with Data Cloud.",
+      "priority_score": 77
+    },
+    {
+      "company": "Southwest Airlines",
+      "industry": "Airlines / Travel",
+      "why_fit": "High customer contact volume, loyalty program, IROPS handling — strong dual Agentforce + Data Cloud story.",
+      "priority_score": 76
+    },
+    {
+      "company": "Nordstrom",
+      "industry": "Retail / Luxury",
+      "why_fit": "Premium customer service DNA meets AI augmentation. Cross-channel (Rack, online, in-store) data unification.",
+      "priority_score": 75
+    },
+    {
+      "company": "Charles Schwab",
+      "industry": "Financial Services",
+      "why_fit": "Post-TD Ameritrade merger creates massive client data unification need. Investor service automation with Agentforce.",
+      "priority_score": 74
+    },
+    {
+      "company": "Duke Energy",
+      "industry": "Energy / Utilities",
+      "why_fit": "Millions of ratepayers with billing, outage, and energy management inquiries. Data Cloud unifies meter, billing, and program data.",
+      "priority_score": 73
+    },
+    {
+      "company": "Carnival Corporation",
+      "industry": "Travel / Cruise",
+      "why_fit": "Guest lifecycle from booking to onboard to post-cruise. Agentforce handles booking modifications and onboard service requests.",
+      "priority_score": 72
+    },
+    {
+      "company": "Allstate Insurance",
+      "industry": "Insurance",
+      "why_fit": "Claims inquiries, policy questions, and quote generation — high-volume Agentforce use cases. Multi-brand data unification.",
+      "priority_score": 71
+    }
+  ]
+}
