@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Elevate — Daily Mantra & Meditation</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-dot"></span>
+    Elevate
+  </div>
+  <nav class="tabs">
+    <button class="tab active" data-view="home">Today</button>
+    <button class="tab" data-view="meditate">Meditate</button>
+    <button class="tab" data-view="teachings">Teachings</button>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HOME / DAILY MANTRA -->
+  <section id="view-home" class="view active">
+    <div class="card mantra-card">
+      <p class="eyebrow" id="today-date">—</p>
+      <h1 class="mantra-text" id="mantra-text">Loading today's mantra…</h1>
+      <p class="mantra-sub" id="mantra-sub"></p>
+      <div class="card-actions">
+        <button class="btn ghost" id="shuffle-btn">Show me another</button>
+        <button class="btn primary" id="goto-meditate-btn">Meditate on this →</button>
+      </div>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat-card">
+        <div class="stat-value" id="streak-value">0</div>
+        <div class="stat-label">Day streak</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="total-value">0</div>
+        <div class="stat-label">Sessions completed</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="minutes-value">0</div>
+        <div class="stat-label">Minutes practiced</div>
+      </div>
+    </div>
+
+    <div class="card quote-card">
+      <p class="quote-label">A thought to sit with</p>
+      <p class="quote-text" id="reflection-text">—</p>
+    </div>
+  </section>
+
+  <!-- MEDITATE -->
+  <section id="view-meditate" class="view">
+    <div class="card timer-card">
+      <p class="eyebrow">Guided by your intention</p>
+      <p class="timer-mantra" id="timer-mantra">—</p>
+
+      <div class="ring-wrap">
+        <svg class="ring" viewBox="0 0 220 220">
+          <circle class="ring-bg" cx="110" cy="110" r="100"></circle>
+          <circle class="ring-progress" id="ring-progress" cx="110" cy="110" r="100"></circle>
+        </svg>
+        <div class="ring-center">
+          <div class="breath-dot" id="breath-dot"></div>
+          <div class="time-display" id="time-display">10:00</div>
+          <div class="breath-label" id="breath-label">Ready</div>
+        </div>
+      </div>
+
+      <div class="presets" id="presets">
+        <button class="preset" data-mins="3">3 min</button>
+        <button class="preset active" data-mins="10">10 min</button>
+        <button class="preset" data-mins="20">20 min</button>
+        <button class="preset" data-mins="30">30 min</button>
+      </div>
+
+      <div class="custom-time">
+        <label for="custom-mins">Custom (minutes)</label>
+        <input type="number" id="custom-mins" min="1" max="120" placeholder="e.g. 15" />
+      </div>
+
+      <div class="card-actions center">
+        <button class="btn primary big" id="start-pause-btn">Begin</button>
+        <button class="btn ghost" id="reset-btn">Reset</button>
+      </div>
+
+      <label class="chime-toggle">
+        <input type="checkbox" id="chime-toggle" checked />
+        Play soft chimes at start &amp; finish
+      </label>
+    </div>
+  </section>
+
+  <!-- TEACHINGS -->
+  <section id="view-teachings" class="view">
+    <div class="card">
+      <p class="eyebrow">Core themes, in brief</p>
+      <h2 class="section-title">Ideas behind the practice</h2>
+      <p class="section-sub">
+        This app draws inspiration from ideas widely associated with Dr. Joe Dispenza's public talks and
+        books — neuroplasticity, mind-body connection, and meditation. The summaries below are written
+        independently for educational purposes; they are not transcripts or quotes from his work, and this
+        app is not affiliated with or endorsed by him.
+      </p>
+    </div>
+    <div class="teachings-grid" id="teachings-grid"></div>
+  </section>
+
+</main>
+
+<footer class="disclaimer">
+  Independent, fan-made app for educational and inspirational use. Not affiliated with, endorsed by, or
+  reviewed by Dr. Joe Dispenza or his organizations. Not a substitute for medical or mental health advice.
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
